@@ -1,1 +1,1 @@
-Welcome to the ACM-ICPC wiki!
+Welcome to the ACM-ICPC!
